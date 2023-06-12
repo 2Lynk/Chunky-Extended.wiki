@@ -1,6 +1,5 @@
-## Commands
-
-/chunky-extend enable
+There are three commands for chunky-extended
+`/chunky-extend enable`
 
 /chunky-extend disable
 
